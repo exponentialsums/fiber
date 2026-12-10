@@ -1,10 +1,6 @@
 #
 # This computes the traces from section 4 of "On a Fiber Conjecture of Wan"
 #
-# See here () for the arxiv link.
-#
-# To compute the traces in Lemma 4.4, set Xi = 1.
-# To compute the traces in Lemma 4.10, set Xi = teich_lift(xi + 2).
 #
 
 using Nemo
